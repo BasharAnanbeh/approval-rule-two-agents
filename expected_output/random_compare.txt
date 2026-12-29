@@ -1,0 +1,9 @@
+Self-check passed.
+
+Random tests, A and B. 'needed' = random tests for a 95% chance to find the fault.
+check       5 steps  needed   10 steps  needed   20 steps  needed
+CAREFUL      0.000%   never     0.000%   never     0.000%   never
+WORD         8.535%      34    25.863%      11    59.176%       4
+KIND         4.738%      62    13.255%      22    29.775%       9
+FOREVER      1.385%     215    10.032%      29    36.166%       7
+COPY         0.081%    3704     1.433%     208     9.115%      32

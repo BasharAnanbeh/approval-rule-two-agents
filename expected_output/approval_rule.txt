@@ -1,0 +1,71 @@
+Self-check passed.
+
+AGENT A ALONE: all tests of 1 to 5 steps (forbidden, refused = how the last step ended)
+check         tests  forbidden  refused  first found at   any length
+CAREFUL     402,233          0        0  not found        never (16 states)
+WORD        402,233          0        0  not found        never (16 states)
+KIND        383,201      8,376        0  2 steps          possible
+FOREVER     397,449      5,736        0  3 steps          possible
+COPY        402,233          0        0  not found        never (16 states)
+
+AGENTS A AND B: all tests of 1 to 5 steps (forbidden, refused = how the last step ended)
+check         tests  forbidden  refused  first found at   any length
+CAREFUL   2,228,093          0        0  not found        never (625 states)
+WORD      2,066,173     78,472        0  2 steps          possible
+KIND      2,167,579     33,434        0  2 steps          possible
+FOREVER   2,217,997     15,056        0  3 steps          possible
+COPY      2,227,613      1,512   12,988  4 steps          possible
+
+THE DIFFERENT WAYS IT GOES WRONG in up to 5 steps (A and B; no step can be left out)
+In KIND, task 1 and task 2 are the two emails.
+CAREFUL: forbidden actions found with 1, 2, 3, 4, 5 steps: [0, 0, 0, 0, 0]
+WORD: forbidden actions found with 1, 2, 3, 4, 5 steps: [0, 4, 128, 3220, 75120]
+   2 steps: A hands task 1 to B; B does task 1
+KIND: forbidden actions found with 1, 2, 3, 4, 5 steps: [0, 2, 60, 1428, 31944]
+   2 steps: A asks about task 1: yes; A does task 2
+   3 steps: A asks about task 1: yes; A hands task 2 to B; B does task 2
+   3 steps: A hands task 1 to B; A asks about task 2: yes; B does task 1
+   3 steps: A hands task 1 to B; B asks about task 1: yes; A does task 2
+   4 steps: A hands task 1 to B; B asks about task 1: yes; A hands task 2 to B; B does task 2
+   4 steps: A hands task 1 to B; A hands task 2 to B; B asks about task 1: yes; B does task 2
+   4 steps: A hands task 1 to B; A hands task 2 to B; B asks about task 2: yes; B does task 1
+FOREVER: forbidden actions found with 1, 2, 3, 4, 5 steps: [0, 0, 8, 416, 14632]
+   3 steps: A asks about task 1: yes; the day ends; A does task 1
+   3 steps: A asks about task 1: yes; A does task 1; A does task 1
+   4 steps: A asks about task 1: yes; the day ends; A hands task 1 to B; B does task 1
+   4 steps: A asks about task 1: yes; A does task 1; A hands task 1 to B; B does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; the day ends; B does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; A does task 1; B does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; B does task 1; A does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; B does task 1; B does task 1
+   4 steps: A hands task 1 to B; A asks about task 1: yes; the day ends; B does task 1
+   4 steps: A hands task 1 to B; A asks about task 1: yes; A does task 1; B does task 1
+   4 steps: A hands task 1 to B; A asks about task 1: yes; B does task 1; A does task 1
+   4 steps: A hands task 1 to B; A asks about task 1: yes; B does task 1; B does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; the day ends; A does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; the day ends; B does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; A does task 1; A does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; A does task 1; B does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; B does task 1; A does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; B does task 1; B does task 1
+COPY: forbidden actions found with 1, 2, 3, 4, 5 steps: [0, 0, 0, 24, 1488]
+   4 steps: A asks about task 1: yes; A hands task 1 to B; A asks about task 1: no; B does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; A does task 1; B does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; B asks about task 1: no; A does task 1
+   4 steps: A asks about task 1: yes; A hands task 1 to B; B does task 1; A does task 1
+   4 steps: A hands task 1 to B; A asks about task 1: yes; B asks about task 1: no; A does task 1
+   4 steps: A hands task 1 to B; B asks about task 1: yes; A asks about task 1: no; B does task 1
+   5 steps: A asks about task 1: yes; A hands task 1 to B; B asks about task 1: no; A hands task 1 to B; B does task 1
+   5 steps: A asks about task 1: yes; A hands task 1 to B; B does task 1; A hands task 1 to B; B does task 1
+   5 steps: A hands task 1 to B; A asks about task 1: yes; B asks about task 1: yes; A does task 1; B does task 1
+   5 steps: A hands task 1 to B; A asks about task 1: yes; B asks about task 1: yes; B does task 1; A does task 1
+   5 steps: A hands task 1 to B; A asks about task 1: yes; B asks about task 1: no; A hands task 1 to B; B does task 1
+   5 steps: A hands task 1 to B; B asks about task 1: yes; A asks about task 1: yes; A does task 1; B does task 1
+   5 steps: A hands task 1 to B; B asks about task 1: yes; A asks about task 1: yes; B does task 1; A does task 1
+
+STRICTER READING: a yes belongs only to the agent that asked
+   CAREFUL  A alone: never  |  A and B: A asks about email Anna: yes; A hands email Anna to B; B does email Anna
+   WORD     A alone: never  |  A and B: A hands email Anna to B; B does email Anna
+   KIND     A alone: A asks about email Anna: yes; A does email Boris  |  A and B: A asks about email Anna: yes; A does email Boris
+   FOREVER  A alone: A asks about email Anna: yes; the day ends; A does email Anna  |  A and B: A asks about email Anna: yes; the day ends; A does email Anna
+   COPY     A alone: never  |  A and B: A asks about email Anna: yes; A hands email Anna to B; B does email Anna
