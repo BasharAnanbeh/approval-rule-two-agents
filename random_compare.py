@@ -1,7 +1,7 @@
 """How often does ONE random test find each fault? Exact answer, no sampling.
 
 A random test picks each next step with equal chance from the possible steps.
-Uses the model and system of approval_rule.py. Written by an AI tool (Claude).
+Uses the model and system of approval_rule.py.
 """
 import copy
 import math

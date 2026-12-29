@@ -48,12 +48,6 @@ In COPY no agent lies. The person says yes once, A hands the task to B, and both
 
 One program using the rights of another is called the "confused deputy". It was shown for AI agents, for example in [arXiv 2601.11893](https://arxiv.org/abs/2601.11893). Sending proof of a person's approval between agents is the subject of [arXiv 2610.39109](https://arxiv.org/abs/2610.39109). Making tests from access rules is also older work. This study only looks at short tests with a handover, made from a model of the approval rule.
 
-## Who did what
-
-AI tools (Claude, by Anthropic) wrote the code and drafted this page. They also filled in details of the rule, such as when a yes ends. A second AI helper wrote its own version from the written rule and got the same numbers. No person has reviewed the code.
-
-Bashar Ananbeh publishes this study.
-
 ## Licence
 
 MIT, see `LICENSE`.

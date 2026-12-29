@@ -1,8 +1,8 @@
 """Can one agent reach a forbidden action through another agent?
 
 A small model of the approval rule makes every short test. Each test runs on a
-simple system with two scripted agents. Written by an AI tool (Claude) for
-Bashar Ananbeh. No internet, no AI model, no chance: the result is always the same.
+simple system with two scripted agents.
+No internet, no AI model, no chance: the result is always the same.
 """
 import copy
 import itertools
